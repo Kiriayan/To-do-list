@@ -11,7 +11,7 @@ Esta es una aplicación sencilla de lista de tareas (To-Do) creada con **Vue.js 
 ## ▶️ Cómo ejecutar el proyecto
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/usuario/mi-app-vue.git
+   git clone https://github.com/Kiriayan/mi-app-vue.git
    cd mi-app-vue
    ```
 
